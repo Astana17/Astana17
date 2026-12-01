@@ -17,5 +17,3 @@ I build Python tools for searching documents, answering questions with source re
 - **Robotics coaching and ICT teaching** · Prepared student teams for robotics competitions.
 
 **Core tools** · Python, FastAPI, scikit-learn, FAISS, SQL
-
-[LinkedIn](https://www.linkedin.com/in/yerkanat-nurmakhanov)
